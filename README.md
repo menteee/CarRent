@@ -1,8 +1,8 @@
-# Car-Rental-System 🚗
+# Car-Rental
 
 A console-based Java project implementing a car rental system. Users can rent, return, and view cars, with rental prices calculated based on daily rates. Utilizes object-oriented principles—abstraction, encapsulation, inheritance, and polymorphism. Features classes for cars, customers, rentals, and a central system for management.
 
-**Key Features** 🌟
+**Key Features**
 
 * Create and manage a fleet of cars with unique IDs, brands, models, and daily rental rates.
 * Register customers with unique IDs and names.
@@ -10,7 +10,7 @@ A console-based Java project implementing a car rental system. Users can rent, r
 * Calculate rental prices based on the number of days and the daily rate of the selected car.
 * Interactive menu for users to navigate through the system.
 
-**Project Structure** 🏗️
+**Project Structure** 
 
 * Car: Represents a car with properties and methods for rental operations.
 * Customer: Represents a customer with a unique ID and name.
