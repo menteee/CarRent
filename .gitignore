@@ -1,0 +1,15 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Java compiled files
+*.class
+out/
+target/
+
+# Bundled JDK - don't upload
+src/oracleJdk-27/
+
+# OS files
+.DS_Store
+Thumbs.db
